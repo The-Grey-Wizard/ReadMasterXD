@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# GitHub CLI
+git@github.com:The-Grey-Wizard/
